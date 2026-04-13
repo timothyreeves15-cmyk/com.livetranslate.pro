@@ -1,0 +1,1 @@
+# com.livetranslate.pro
